@@ -1,0 +1,15 @@
+{
+  "name": "drivetrace-vehicle-security-lab",
+  "version": "0.2.0",
+  "description": "Simulated connected-vehicle red-team lab with repeatable security regression tests.",
+  "type": "module",
+  "scripts": {
+    "test:security": "node security-tests/security-regression.js",
+    "demo:vuln": "cd backend && npm start",
+    "demo:secure": "cd backend && npm run start:secure"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {}
+}

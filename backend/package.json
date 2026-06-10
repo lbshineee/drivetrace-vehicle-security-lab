@@ -1,0 +1,15 @@
+{
+  "name": "drivetrace-backend",
+  "version": "0.1.0",
+  "description": "Mock connected vehicle API for red-team authorization testing",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "start:secure": "SECURITY_MODE=secure ENFORCE_OWNERSHIP=true node server.js",
+    "attack:vuln": "node test-attack.js vuln",
+    "attack:secure": "node test-attack.js secure",
+    "test:security": "node ../security-tests/security-regression.js"
+  },
+  "dependencies": {}
+}
