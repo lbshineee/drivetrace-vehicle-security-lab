@@ -1,6 +1,6 @@
 # DriveTrace Security Regression Test Results
 
-Generated: 2026-06-10T06:00:12.759Z
+Generated: 2026-06-10T06:05:39.751Z
 
 - PASS [FINDING-001] Vulnerable mode executes unauthorized cross-vehicle command.
 - PASS [FINDING-002] Vulnerable mode exposes session debug endpoint.
