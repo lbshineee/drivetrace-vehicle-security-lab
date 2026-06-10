@@ -16,6 +16,10 @@ DriveTrace is a safe security lab that models a connected-vehicle command platfo
 
 > **Scope note:** This project uses only simulated vehicle data and mock CAN-style messages. It does not target real vehicles, real Tesla systems, or any third-party infrastructure.
 
+## Why this matters
+
+Connected-vehicle systems depend on strict authorization around vehicle ownership and command execution. DriveTrace models how a broken object-level authorization flaw could allow an authenticated user to send commands to a vehicle they do not own, then demonstrates secure remediation and regression testing.
+
 ## Current attack chains
 
 ### DT-001: Broken object-level authorization
