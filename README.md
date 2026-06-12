@@ -140,13 +140,4 @@ node analyze-can.js simulated_can_log.csv
 - Audit-log-based detection thinking
 - Automotive-security awareness using mock vehicle command and CAN-style data
 
-## Resume bullet draft
 
-**DriveTrace — Simulated Connected Vehicle Red-Team Lab**
-- Built a simulated connected-vehicle platform with authentication, fleet APIs, vehicle command workflows, telemetry logs, and mock CAN-style messages to model vehicle software attack surfaces.
-- Conducted source-code review and security testing to identify broken object-level authorization in vehicle command APIs; documented exploit path, impact, affected code, remediation, and retest results in a red-team style report.
-- Implemented authorization fixes, security regression tests, structured audit logs, and detection logic for suspicious command attempts across simulated fleet telemetry.
-
-## Interview prep
-
-See [`docs/interview-walkthrough.md`](docs/interview-walkthrough.md) for a concise explanation of the project, its relevance to red-team work, and technical talking points.
